@@ -1,0 +1,115 @@
+import type { Dashboard } from "./types";
+
+export const DEFAULT_DASHBOARDS: Dashboard[] = [
+  {
+    id: "home",
+    name: "Home",
+    bubbles: [
+      {
+        id: "b1",
+        name: "Clean kitchen",
+        icon: "🍳",
+        color: "lavender",
+        x: 18,
+        y: 22,
+        isNext: true,
+        smallBubbles: [
+          { id: "s1", label: "Empty dishwasher", x: 35, y: 40, completed: false },
+          { id: "s2", label: "Wipe counters", x: 62, y: 55, completed: false },
+          { id: "s3", label: "Sweep floor", x: 45, y: 30, completed: false },
+          { id: "s4", label: "Clean sink", x: 55, y: 65, completed: false },
+          { id: "s5", label: "Take out rubbish", x: 40, y: 50, completed: false },
+          { id: "s6", label: "Wipe appliances", x: 50, y: 45, completed: false },
+          { id: "s7", label: "Restock towels", x: 60, y: 35, completed: false },
+        ],
+      },
+      {
+        id: "b2",
+        name: "Morning routine",
+        icon: "🥪",
+        color: "peach",
+        x: 52,
+        y: 18,
+        smallBubbles: [
+          { id: "s8", label: "Make bed", x: 40, y: 35, completed: true },
+          { id: "s9", label: "Stretch", x: 55, y: 45, completed: true },
+          { id: "s10", label: "Breakfast", x: 45, y: 55, completed: true },
+          { id: "s11", label: "Pack bag", x: 50, y: 40, completed: false },
+          { id: "s12", label: "Skincare", x: 35, y: 50, completed: false },
+          { id: "s13", label: "Plan day", x: 60, y: 38, completed: false },
+          { id: "s14", label: "Water plants", x: 42, y: 62, completed: false },
+          { id: "s15", label: "Quick tidy", x: 58, y: 52, completed: false },
+        ],
+      },
+      {
+        id: "b3",
+        name: "Exercise",
+        icon: "🗑️",
+        color: "mint",
+        x: 72,
+        y: 38,
+        smallBubbles: [
+          { id: "s16", label: "Warm up", x: 40, y: 35, completed: true },
+          { id: "s17", label: "Main workout", x: 55, y: 45, completed: true },
+          { id: "s18", label: "Cool down", x: 45, y: 55, completed: false },
+          { id: "s19", label: "Stretch", x: 50, y: 40, completed: false },
+          { id: "s20", label: "Hydrate", x: 35, y: 50, completed: false },
+          { id: "s21", label: "Log session", x: 60, y: 38, completed: false },
+        ],
+      },
+      {
+        id: "b4",
+        name: "Birthday party",
+        icon: "🎈",
+        color: "rose",
+        x: 28,
+        y: 58,
+        smallBubbles: [
+          { id: "s22", label: "Buy candles", x: 40, y: 35, completed: true },
+          { id: "s23", label: "Send invites", x: 58, y: 48, completed: true },
+          { id: "s24", label: "Pick up cake", x: 45, y: 62, completed: true },
+          { id: "s25", label: "Decorations", x: 50, y: 42, completed: false },
+          { id: "s26", label: "Party bags", x: 38, y: 55, completed: false },
+          { id: "s27", label: "Playlist", x: 62, y: 40, completed: false },
+          { id: "s28", label: "Confirm guests", x: 48, y: 58, completed: false },
+          { id: "s29", label: "Tidy up after", x: 55, y: 50, completed: false },
+        ],
+      },
+      {
+        id: "b5",
+        name: "Study for test",
+        icon: "📚",
+        color: "sky",
+        x: 58,
+        y: 62,
+        smallBubbles: [
+          { id: "s30", label: "Review notes", x: 40, y: 35, completed: false },
+          { id: "s31", label: "Practice questions", x: 55, y: 45, completed: false },
+          { id: "s32", label: "Make flashcards", x: 45, y: 55, completed: false },
+        ],
+      },
+    ],
+  },
+  {
+    id: "projects",
+    name: "Projects",
+    bubbles: [],
+  },
+  {
+    id: "work",
+    name: "Work",
+    bubbles: [],
+  },
+  {
+    id: "kids",
+    name: "Kids",
+    bubbles: [],
+  },
+  {
+    id: "personal",
+    name: "Personal",
+    bubbles: [],
+  },
+];
+
+export const DASHBOARD_PRESETS = ["Home", "Projects", "Work", "Kids", "Personal"];
